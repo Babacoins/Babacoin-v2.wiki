@@ -3,7 +3,7 @@
 ![](https://github.com/Babacoins/Babacoin-v2/blob/master/doc/img/sshot-1.png)
 
 
-2.you need 2501 babacoin 2500 for colateral masternode and 1 babacoin for transaksion fee maybe less than that
+2.you need 2501 babacoin 2500 for colateral masternode and 1 babacoin for transaction fee maybe less than that
 
 ![](https://github.com/Babacoins/Babacoin-v2/blob/master/doc/img/sshot-2.png)
 
