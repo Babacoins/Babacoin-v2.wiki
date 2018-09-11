@@ -58,10 +58,9 @@ addnode=155.94.175.76
 addnode=155.94.175.72
 masternodeaddr=127.0.0.1:8888
 masternodeprivkey=2a2awUqgSXskdDznDfvCYb9FxhMwnmYcicsb5gkjLmHHbuQQteb   <--- this is masternode private key in step 7 
-https://github.com/Babacoins/Babacoin-v2/blob/master/doc/img/sshot-12.png
-
+![](https://github.com/Babacoins/Babacoin-v2/blob/master/doc/img/sshot-12.png)
 12.close windows qt then reopen windows qt then go to masternode you will find like this in there 
- https://github.com/Babacoins/Babacoin-v2/blob/master/doc/img/sshot-13.png
+ ![](https://github.com/Babacoins/Babacoin-v2/blob/master/doc/img/sshot-13.png)
  then click start alias your masternode now active
 
 13.wait for a while around 10 minute to 1 hour maybe more if you get interest like this 
